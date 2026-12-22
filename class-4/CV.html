@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Shabab Sayem - CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bg: '#F5EFE6',
+                        surface: '#E4D8C8',
+                        field: '#FAF6F0',
+                        line: '#CBBBA5',
+                        divider: '#D9CBB8',
+                        dark: '#4A3222',
+                        body: '#5C4033',
+                        accent: '#7A5F47',
+                    },
+                    fontFamily: {
+                        sans: ['Arial', 'Helvetica', 'sans-serif'],
+                        serif: ['Georgia', 'Times New Roman', 'serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="bg-bg text-dark font-sans leading-relaxed">
+    <header class="bg-surface border-b border-line sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto flex justify-center items-center py-4 px-6">
+            <nav class="md:flex justify-center gap-7 flex-wrap hidden">
+                <a href="#home" class="text-dark no-underline text-sm font-bold hover:text-accent">Home</a>
+                <a href="#about" class="text-dark no-underline text-sm font-bold hover:text-accent">About</a>
+                <a href="#skills" class="text-dark no-underline text-sm font-bold hover:text-accent">Skills</a>
+                <a href="#education" class="text-dark no-underline text-sm font-bold hover:text-accent">Education</a>
+                <a href="#contact" class="text-dark no-underline text-sm font-bold hover:text-accent">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="bg-bg border-b border-divider py-16">
+            <div class="max-w-5xl mx-auto px-6 flex items-center justify-between gap-10">
+                <div class="flex-1">
+                    <p class="text-xs font-bold md:uppercase tracking-widest text-accent mb-2.5">Portfolio &amp; CV</p>
+                    <h1 class="font-serif sm:text-xl text-dark xl:text-5xl lg:text-3xl text-lg font-normal leading-tight mb-2">Muhammad Shabab Sayem</h1>
+                    <p class="text-base font-bold text-accent mb-4">Web &amp; Digital Product Developer</p>
+                    <p class="text-base text-body mb-6 max-w-lg">
+                        I am a Computer Science and Engineering student at Northern University of Business and
+                        Technology, Khulna (NUBTK), currently completing my graduation. I am a quick learner, focused,
+                        and adaptable individual with the ability to quickly learn and work with new technologies. I
+                        have strong communication and public speaking skills in both Bangla and English, along with a
+                        passion for creating high-quality digital products. I enjoy problem-solving, exploring new
+                        ideas, and turning creative concepts into practical solutions.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="#contact"
+                            class="inline-block py-2.5 px-5 bg-dark text-bg no-underline border-0 text-sm font-bold cursor-pointer hover:bg-accent"><i
+                                class="fa-solid fa-envelope mr-1.5"></i> Get in Touch</a>
+                        <a href="https://github.com/Sha-bab" target="_blank"
+                            class="inline-block py-2.5 px-5 border border-accent text-dark no-underline text-sm font-bold hover:bg-surface"><i
+                                class="fa-brands fa-github mr-1.5"></i> GitHub</a>
+                    </div>
+                </div>
+
+                <div class="w-60 h-64 rounded-t-full rounded-b-lg overflow-hidden border-4 border-divider shrink-0">
+                    <img src="./images/profile.jpg" alt="Muhammad Shabab Sayem"
+                        class="w-full h-full object-cover block">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-12 border-b border-divider">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="font-serif text-dark text-2xl font-normal mb-6 pl-3 border-l-4 border-accent">About Me</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-7 items-start">
+                    <p class="text-base text-body">
+                        I'm a Computer Science &amp; Engineering student at Northern University
+                        of Business and Technology, Khulna. I enjoy building responsive web apps,
+                        designing clean interfaces, and turning ideas into working digital products.
+                    </p>
+                    <div class="bg-surface border border-line py-4 px-5 text-sm text-dark">
+                        <p class="mb-2"><i class="fa-solid fa-location-dot text-accent w-5"></i>
+                            <strong>Location:</strong> Khulna, Bangladesh
+                        </p>
+                        <p class="mb-2"><i class="fa-solid fa-envelope text-accent w-5"></i> <strong>Email:</strong>
+                            muhammadshababsayem@gmail.com
+                        </p>
+                        <p class="mb-2"><i class="fa-solid fa-phone text-accent w-5"></i> <strong>Phone:</strong> 01935
+                            160652</p>
+                        <p><i class="fa-solid fa-briefcase text-accent w-5"></i> <strong>Experience:</strong> Zayer
+                            Tech, Upwork</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-12 border-b border-divider">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="font-serif text-dark text-2xl font-normal mb-6 pl-3 border-l-4 border-accent">Skills</h2>
+                <ul class="list-none flex flex-wrap gap-2.5">
+                    <li
+                        class="bg-surface border border-line py-2.5 px-4 text-sm font-bold text-dark hover:bg-accent hover:border-accent hover:text-bg">
+                        UI/UX</li>
+                    <li
+                        class="bg-surface border border-line py-2.5 px-4 text-sm font-bold text-dark hover:bg-accent hover:border-accent hover:text-bg">
+                        PHP</li>
+                    <li
+                        class="bg-surface border border-line py-2.5 px-4 text-sm font-bold text-dark hover:bg-accent hover:border-accent hover:text-bg">
+                        Flutter</li>
+                    <li
+                        class="bg-surface border border-line py-2.5 px-4 text-sm font-bold text-dark hover:bg-accent hover:border-accent hover:text-bg">
+                        C++</li>
+                    <li
+                        class="bg-surface border border-line py-2.5 px-4 text-sm font-bold text-dark hover:bg-accent hover:border-accent hover:text-bg">
+                        System Design</li>
+                    <li
+                        class="bg-surface border border-line py-2.5 px-4 text-sm font-bold text-dark hover:bg-accent hover:border-accent hover:text-bg">
+                        DSA</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education" class="py-12 border-b border-divider">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="font-serif text-dark text-2xl font-normal mb-6 pl-3 border-l-4 border-accent">Education</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse text-left text-sm bg-bg">
+                        <thead>
+                            <tr>
+                                <th
+                                    class="bg-surface py-3 px-3.5 border-b-2 border-accent text-xs uppercase tracking-wider text-dark">
+                                    Degree</th>
+                                <th
+                                    class="bg-surface py-3 px-3.5 border-b-2 border-accent text-xs uppercase tracking-wider text-dark">
+                                    Institution</th>
+                                <th
+                                    class="bg-surface py-3 px-3.5 border-b-2 border-accent text-xs uppercase tracking-wider text-dark">
+                                    Year</th>
+                                <th
+                                    class="bg-surface py-3 px-3.5 border-b-2 border-accent text-xs uppercase tracking-wider text-dark">
+                                    Result</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-3 px-3.5 border-b border-divider text-body">B.Sc. in CSE</td>
+                                <td class="py-3 px-3.5 border-b border-divider text-body">Northern University of
+                                    Business and Technology, Khulna</td>
+                                <td class="py-3 px-3.5 border-b border-divider text-body">2023 – Ongoing</td>
+                                <td class="py-3 px-3.5 border-b border-divider text-body">CGPA 3.99</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-3.5 border-b border-divider text-body">HSC</td>
+                                <td class="py-3 px-3.5 border-b border-divider text-body">Khulna Public College</td>
+                                <td class="py-3 px-3.5 border-b border-divider text-body">2019 – 2021</td>
+                                <td class="py-3 px-3.5 border-b border-divider text-body">GPA 5.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-12">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="font-serif text-dark text-2xl font-normal mb-6 pl-3 border-l-4 border-accent">Contact</h2>
+                <form action="#" class="max-w-2xl flex flex-col gap-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex flex-col gap-1.5">
+                            <label for="name" class="text-xs font-bold text-dark">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required
+                                class="py-2.5 px-3 bg-field border border-line text-sm text-dark">
+                        </div>
+                        <div class="flex flex-col gap-1.5">
+                            <label for="email" class="text-xs font-bold text-dark">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Your email" required
+                                class="py-2.5 px-3 bg-field border border-line text-sm text-dark">
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="message" class="text-xs font-bold text-dark">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Write your message..." required
+                            class="py-2.5 px-3 bg-field border border-line text-sm text-dark"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="inline-block py-2.5 px-5 bg-dark text-bg no-underline border-0 text-sm font-bold cursor-pointer hover:bg-accent"><i
+                            class="fa-solid fa-paper-plane mr-1.5"></i> Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-surface border-t border-line text-dark py-11 text-base">
+        <div class="max-w-5xl mx-auto px-6 flex justify-between items-center flex-wrap gap-4">
+            <p class="text-body italic">Always learning, building, and turning ideas into real solutions.</p>
+            <div class="flex gap-6">
+                <a href="mailto:muhammadshababsayem@gmail.com"
+                    class="text-dark no-underline font-bold inline-flex items-center gap-2 hover:text-accent"><i
+                        class="fa-solid fa-envelope"></i> Email</a>
+                <a href="https://github.com/Sha-bab" target="_blank"
+                    class="text-dark no-underline font-bold inline-flex items-center gap-2 hover:text-accent"><i
+                        class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://www.facebook.com/" target="_blank"
+                    class="text-dark no-underline font-bold inline-flex items-center gap-2 hover:text-accent"><i
+                        class="fa-brands fa-facebook"></i> Facebook</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
